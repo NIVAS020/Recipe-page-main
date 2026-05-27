@@ -1,0 +1,160 @@
+*{
+    border: 0;
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+}
+html{
+    background-color: hsl(30, 54%, 90%);
+}
+body{
+    display: flex;
+    place-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.container{
+ 
+    background-color: white;
+    padding: 2rem;
+    padding-left: 3rem;
+    margin-left: 5rem;
+    margin-top: 5rem;
+    border-radius: 1.5%;
+}
+.recipe-image,img{
+    width: 100%;
+    height: auto;
+    border-radius: 1.5%;
+    margin-bottom: 1.5rem;
+}
+.recipe-information h1{
+    margin-bottom:1.5rem;
+    font-family: young serif;
+    display:block;
+       
+}
+.description{
+    font-family: outfit;
+    margin-bottom:1.5rem; 
+}
+.preparation-time{
+    background-color: #fff5fa;
+    padding: 20px;
+    border-radius:12px;
+    width:90%;
+    margin-top:30px;
+    font-family: outfit;
+    font-size: adjust;
+
+}
+.preparation-time h3{
+    color:#7b284f;
+    margin-bottom:10px;
+}
+.preparation-time ul{
+    padding-left:20px;
+}
+.preparation-time li{
+    margin-bottom:10px;
+}
+.recipe-steps h2{
+    font-family:young serif;
+    color:#7b284f;
+    padding:10px;
+}
+.recipe-steps ul{
+    font-family: outfit;
+    padding-left:20px;
+
+}
+.recipe-steps li{
+    margin-bottom:10px;
+}
+hr{
+    border:none;
+    border-top:2px solid lightgray;
+    margin:20px 0;
+}
+.instructions h2{
+    font-family:"Young serif",serif;
+    color:#7b284f;
+    padding:10px;
+}
+.instructions ul{
+    font-family: outfit;
+    padding-left:20px;
+}
+.instructions li{
+    margin-bottom:10px;
+}
+.details{
+margin-top:30px;
+}
+.details h2{
+  color: #7b284f;
+  font-size: 32px;
+  margin-bottom: 15px;
+  font-family: "Young Serif", serif;
+}
+.details p
+{
+    color: #5f564d;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table tr {
+  border-bottom: 1px solid #ddd;
+}
+
+table td {
+  padding: 15px 10px;
+  font-size: 16px;
+}
+
+table td:first-child {
+  color: #5f564d;
+}
+
+table td:last-child {
+  color: #7b284f;
+  font-weight: bold;
+}
+.attribution {
+  margin-top: 2rem;
+}
+@media only screen and (max-width: 600px) {
+  body {
+    align-items: stretch;
+  }
+
+  .container {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 0;
+    padding: 1.5rem;
+    border-radius: 0;
+  }
+
+  .recipe-image img {
+    border-radius: 0;
+  }
+
+  .preparation-time {
+    width: 100%;
+  }
+
+  .recipe-information h1 {
+    font-size: 2rem;
+  }
+
+  .attribution {
+    padding: 1rem;
+    text-align: center;
+  }
+}
